@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MacBook Сату</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <div class="header__logo">MacStore</div>
+        <nav class="header__nav">
+          <a href="#" class="header__nav-link">Басты</a>
+          <a href="#" class="header__nav-link">Біз туралы</a>
+          <a href="#" class="header__nav-link">Қызметтер</a>
+          <a href="#" class="header__nav-link">Байланыс</a>
+        </nav>
+        <div class="header__actions">
+          <button class="header__search-btn">🔍</button>
+          <div class="header__search-container">
+            <input type="text" class="header__search-input" placeholder="MacBook іздеу...">
+            <div class="header__search-results" style="display: none;"></div>
+          </div>
+          <button class="header__request-btn">Өтініш қалдыру</button>
+          <button class="header__burger-btn">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="products">
+    <div class="container">
+      <h2 class="products__title">Macbook center</h2>
+      <div class="products__filters">
+        <button class="products__filter-btn" data-filter="all">Барлығы</button>
+        <button class="products__filter-btn" data-filter="macbook-air">MacBook Air</button>
+        <button class="products__filter-btn" data-filter="macbook-pro">MacBook Pro</button>
+      </div>
+      <div class="products__grid">
+        <div class="products__item" data-category="macbook-air">
+          <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRxa1-HzRySgykAGTy8dLPn_3r7-DfRYXiCOlildOInEGQOt_e5OTHoiT7RVq8yA0o-K5JpEPRSLyqjYKB-TtRCp5OBacVqhVdnw4Dk8DTilt2yiiBdrT4GnIfbbcZbuCzF3oG8GA&usqp=CAc" alt="MacBook Air M1">
+          <h3>MacBook Air M1</h3>
+          <p>399,990 ₸</p>
+          <button class="products__buy-btn">Сатып алу</button>
+        </div>
+        <div class="products__item" data-category="macbook-air">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTgs_v20RylBgKMM7GEczEJl3qxGR5TfKGBiwBIgZBmPWYQ7lg7HOIsPRk79Hv5LtMcRTIckPRdGu6GWxAnxfV_ReH-OZJTk-VHgmkXbeY8wdarENpH81sEZxjx&usqp=CAc" alt="MacBook Air M2">
+          <h3>MacBook Air M2</h3>
+          <p>549,990 ₸</p>
+          <button class="products__buy-btn">Сатып алу</button>
+        </div>
+        <div class="products__item" data-category="macbook-pro">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQydBvrJlHFRx1TWJ3NbSbRrP9sbKHuNFcrO35AYGoXumdz8OpK8XNqCi8UFoNNNxsbzlCR2X14l9-YjQOIka3QI70D-XX4HQXKnxLDhPNSkoP_R_LIFtVuTmFY&usqp=CAc" alt="MacBook Pro M4">
+          <h3>MacBook Pro M4</h3>
+          <p>1,114,990 ₸</p>
+          <button class="products__buy-btn">Сатып алу</button>
+        </div>
+        <div class="products__item" data-category="macbook-pro">
+          <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS73HF4D1ozpxuLBZGdoDHaTE7mUPWT-ritIi2LXjXEZyTbFb-XYVYtvOLmme4mJWKh4PUCi6_O__xK9dKpAjrD5CPdNcW4KUkMzs_tlE2OaT81S4sNTPHeJQ0&usqp=CAc" alt="MacBook Pro M3 Pro">
+          <h3>MacBook Pro M3 Pro</h3>
+          <p>1,594,990 ₸</p>
+          <button class="products__buy-btn">Сатып алу</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
